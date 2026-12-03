@@ -2743,3 +2743,17 @@ input, select, textarea {
 .item header h3.btn[aria-expanded="true"]::after {
 	transform: rotate(180deg);
 }
+
+.enlace-repo {
+	border-bottom: none;
+	font-weight: 600;
+}
+
+.enlace-repo {
+	border-bottom: none;
+	font-weight: 600;
+}
+
+.enlace-repo:hover {
+	color: #E8590C;
+}
