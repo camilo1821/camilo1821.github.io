@@ -2690,10 +2690,42 @@ input, select, textarea {
 	transition: transform 0.35s ease-in-out, box-shadow 0.35s ease-in-out;
 }
 
+.portfolio-card-pair {
+	align-items: stretch;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	grid-auto-rows: 1fr;
+}
+
+.portfolio-card-pair > [class*="col"] {
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	width: 100%;
+	min-width: 0;
+}
+
+.portfolio-card-pair .item {
+	width: 100%;
+	height: 100%;
+	box-sizing: border-box;
+	min-height: 0;
+}
+
+@media screen and (max-width: 736px) {
+	.portfolio-card-pair {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
 .item:hover {
 	transform: scale(1.05);
 	z-index: 2; /* para que quede por encima de las tarjetas vecinas */
 	box-shadow: 0 0 25px 4px rgba(4, 183, 209, 0.45); /* cyan #04B7D1 de tu nav */
+}
+
+.portfolio-card-pair .item:hover {
+	transform: none;
 }
 
 .item h3.btn,
@@ -2722,7 +2754,15 @@ input, select, textarea {
 	color: #444;
 	letter-spacing: 0;
 	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 3.2em;
+	box-sizing: border-box;
 	padding: 0.4em 0.8em;
+	line-height: 1.2;
+	text-align: center;
 	transition: color 0.3s ease-in-out;
 }
 
