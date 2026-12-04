@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CB monogram">
+  <rect width="64" height="64" rx="12" fill="#17202a"/>
+  <path d="M41 18H29c-7 0-12 6-12 14s5 14 12 14h12" fill="none" stroke="#f7f4ea" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 18v28h8c6 0 10-3 10-7 0-3-2-5-5-6 2-1 4-3 4-6 0-5-4-9-10-9h-7zm7 6c3 0 5 1 5 3 0 3-2 4-5 4h-1v-7h1zm1 13c3 0 5 1 5 4 0 2-2 4-5 4h-2v-8h2z" fill="#f7f4ea"/>
+  <rect x="14" y="51" width="36" height="3" rx="1.5" fill="#42d3c2"/>
+</svg>
